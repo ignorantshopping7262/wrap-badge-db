@@ -1,0 +1,965 @@
+{
+ "schema": 1,
+ "runId": "f6a212d7",
+ "generatedAt": 1795871681,
+ "generatedAtIso": "2026-11-28T13:14:41.000Z",
+ "dbVersion": "ae93843d2c9a",
+ "rankMetric": "discovery order across explore sorts [top-playing-now, top-trending, most-engaging, top-revisited, up-and-coming] (rank 1 = first); not a guaranteed popularity ordering beyond what those sorts return",
+ "target": 1000,
+ "topGames": 1000,
+ "retainedGames": 0,
+ "totalGames": 1000,
+ "shortfall": 0,
+ "totalBadges": 12615,
+ "enabledBadges": 12615,
+ "disabledBadges": 0,
+ "shardCount": 64,
+ "badgeFields": [
+  "id",
+  "name",
+  "description",
+  "iconImageId",
+  "enabled",
+  "created",
+  "updated",
+  "awardedCount",
+  "pastDayAwarded",
+  "winRate",
+  "firstSeen"
+ ],
+ "shards": [
+  {
+   "f": "shards/s00.json",
+   "h": "36faa2027c94",
+   "ih": "e62ea0ffc823",
+   "games": 20,
+   "badges": 127,
+   "bytes": 25484
+  },
+  {
+   "f": "shards/s01.json",
+   "h": "baf9df790fc5",
+   "ih": "16d2d4c54ee3",
+   "games": 17,
+   "badges": 145,
+   "bytes": 26832
+  },
+  {
+   "f": "shards/s02.json",
+   "h": "38c7a7731c66",
+   "ih": "88f4d812e029",
+   "games": 19,
+   "badges": 172,
+   "bytes": 28778
+  },
+  {
+   "f": "shards/s03.json",
+   "h": "fae3790ee75f",
+   "ih": "a28a5a80389c",
+   "games": 21,
+   "badges": 516,
+   "bytes": 81371
+  },
+  {
+   "f": "shards/s04.json",
+   "h": "ead52e617f45",
+   "ih": "8776d7395071",
+   "games": 14,
+   "badges": 58,
+   "bytes": 12394
+  },
+  {
+   "f": "shards/s05.json",
+   "h": "c9d8b2462d1c",
+   "ih": "71fc5449c34e",
+   "games": 10,
+   "badges": 103,
+   "bytes": 16791
+  },
+  {
+   "f": "shards/s06.json",
+   "h": "1ec8991dcf9c",
+   "ih": "08b93f126333",
+   "games": 21,
+   "badges": 298,
+   "bytes": 48862
+  },
+  {
+   "f": "shards/s07.json",
+   "h": "7564a94e1662",
+   "ih": "acc1251bc5ae",
+   "games": 20,
+   "badges": 136,
+   "bytes": 23999
+  },
+  {
+   "f": "shards/s08.json",
+   "h": "635004a833be",
+   "ih": "e7104888d4a7",
+   "games": 16,
+   "badges": 116,
+   "bytes": 20474
+  },
+  {
+   "f": "shards/s09.json",
+   "h": "8300d3181384",
+   "ih": "c2f1e94008f5",
+   "games": 12,
+   "badges": 82,
+   "bytes": 14943
+  },
+  {
+   "f": "shards/s10.json",
+   "h": "c2618872da6d",
+   "ih": "3a28470951ff",
+   "games": 16,
+   "badges": 95,
+   "bytes": 19555
+  },
+  {
+   "f": "shards/s11.json",
+   "h": "bf98bc4db37d",
+   "ih": "9834a3df17e9",
+   "games": 14,
+   "badges": 70,
+   "bytes": 13791
+  },
+  {
+   "f": "shards/s12.json",
+   "h": "37314a6bf418",
+   "ih": "561b0eadae45",
+   "games": 12,
+   "badges": 142,
+   "bytes": 23513
+  },
+  {
+   "f": "shards/s13.json",
+   "h": "dd0d1863ac31",
+   "ih": "606c100160df",
+   "games": 20,
+   "badges": 315,
+   "bytes": 55679
+  },
+  {
+   "f": "shards/s14.json",
+   "h": "5cefe048de73",
+   "ih": "0bf00751496b",
+   "games": 11,
+   "badges": 117,
+   "bytes": 23283
+  },
+  {
+   "f": "shards/s15.json",
+   "h": "f0ba3a60d907",
+   "ih": "9f37d0d43020",
+   "games": 22,
+   "badges": 331,
+   "bytes": 62289
+  },
+  {
+   "f": "shards/s16.json",
+   "h": "dd16f8170e12",
+   "ih": "7bde623a85db",
+   "games": 11,
+   "badges": 109,
+   "bytes": 20333
+  },
+  {
+   "f": "shards/s17.json",
+   "h": "af08beaf1f76",
+   "ih": "fbb3b6b7bc23",
+   "games": 21,
+   "badges": 118,
+   "bytes": 23956
+  },
+  {
+   "f": "shards/s18.json",
+   "h": "162216a31428",
+   "ih": "5c42ff12ce95",
+   "games": 18,
+   "badges": 145,
+   "bytes": 29685
+  },
+  {
+   "f": "shards/s19.json",
+   "h": "42f5b88cb82c",
+   "ih": "360bc477ddda",
+   "games": 10,
+   "badges": 78,
+   "bytes": 15278
+  },
+  {
+   "f": "shards/s20.json",
+   "h": "934425b579db",
+   "ih": "558bf788e740",
+   "games": 14,
+   "badges": 117,
+   "bytes": 20185
+  },
+  {
+   "f": "shards/s21.json",
+   "h": "fe1da804e1eb",
+   "ih": "56bd3c260249",
+   "games": 17,
+   "badges": 123,
+   "bytes": 21186
+  },
+  {
+   "f": "shards/s22.json",
+   "h": "1e514bfa1eee",
+   "ih": "1301241ac985",
+   "games": 11,
+   "badges": 163,
+   "bytes": 25285
+  },
+  {
+   "f": "shards/s23.json",
+   "h": "a1d14ca0eac5",
+   "ih": "08536b2b4eb1",
+   "games": 20,
+   "badges": 209,
+   "bytes": 34447
+  },
+  {
+   "f": "shards/s24.json",
+   "h": "2c37d80289ff",
+   "ih": "e18af91ae2af",
+   "games": 11,
+   "badges": 134,
+   "bytes": 20767
+  },
+  {
+   "f": "shards/s25.json",
+   "h": "3ecef0e9b9e7",
+   "ih": "214978f070aa",
+   "games": 15,
+   "badges": 369,
+   "bytes": 53081
+  },
+  {
+   "f": "shards/s26.json",
+   "h": "ae0b3e58f631",
+   "ih": "5b44f2051f00",
+   "games": 16,
+   "badges": 106,
+   "bytes": 18319
+  },
+  {
+   "f": "shards/s27.json",
+   "h": "b6903ba9561c",
+   "ih": "d9623d595ba3",
+   "games": 17,
+   "badges": 196,
+   "bytes": 34541
+  },
+  {
+   "f": "shards/s28.json",
+   "h": "d9d5bc29859d",
+   "ih": "c923ed3c754b",
+   "games": 22,
+   "badges": 363,
+   "bytes": 52535
+  },
+  {
+   "f": "shards/s29.json",
+   "h": "579081fd6d0c",
+   "ih": "3457172700e5",
+   "games": 12,
+   "badges": 274,
+   "bytes": 41773
+  },
+  {
+   "f": "shards/s30.json",
+   "h": "7aa5bb51d53a",
+   "ih": "83727bf7455b",
+   "games": 13,
+   "badges": 99,
+   "bytes": 15669
+  },
+  {
+   "f": "shards/s31.json",
+   "h": "c5ff1c91e566",
+   "ih": "8afece1bc98d",
+   "games": 13,
+   "badges": 78,
+   "bytes": 16099
+  },
+  {
+   "f": "shards/s32.json",
+   "h": "138e5d340e9b",
+   "ih": "80a5a2cfbaff",
+   "games": 15,
+   "badges": 249,
+   "bytes": 42915
+  },
+  {
+   "f": "shards/s33.json",
+   "h": "c275639c5edc",
+   "ih": "a1d890c28b64",
+   "games": 16,
+   "badges": 116,
+   "bytes": 22737
+  },
+  {
+   "f": "shards/s34.json",
+   "h": "0ac8f1808dbd",
+   "ih": "0ecc23ec8d0f",
+   "games": 19,
+   "badges": 229,
+   "bytes": 39554
+  },
+  {
+   "f": "shards/s35.json",
+   "h": "71771fbe1ece",
+   "ih": "2fa383e27a58",
+   "games": 13,
+   "badges": 321,
+   "bytes": 52808
+  },
+  {
+   "f": "shards/s36.json",
+   "h": "d00b726f3d8a",
+   "ih": "f77967b34d0d",
+   "games": 16,
+   "badges": 74,
+   "bytes": 15974
+  },
+  {
+   "f": "shards/s37.json",
+   "h": "cb05b5d991da",
+   "ih": "c8c884a30c18",
+   "games": 18,
+   "badges": 322,
+   "bytes": 48104
+  },
+  {
+   "f": "shards/s38.json",
+   "h": "52ca92604469",
+   "ih": "dd984379679a",
+   "games": 12,
+   "badges": 43,
+   "bytes": 10249
+  },
+  {
+   "f": "shards/s39.json",
+   "h": "b641d4630d31",
+   "ih": "34265e22b90d",
+   "games": 12,
+   "badges": 542,
+   "bytes": 137723
+  },
+  {
+   "f": "shards/s40.json",
+   "h": "522d3fae1972",
+   "ih": "900c1d0382f9",
+   "games": 21,
+   "badges": 640,
+   "bytes": 97332
+  },
+  {
+   "f": "shards/s41.json",
+   "h": "663249241156",
+   "ih": "9419893f66eb",
+   "games": 18,
+   "badges": 129,
+   "bytes": 23637
+  },
+  {
+   "f": "shards/s42.json",
+   "h": "3b00f5d73cc1",
+   "ih": "33e1fa19cf23",
+   "games": 13,
+   "badges": 308,
+   "bytes": 47760
+  },
+  {
+   "f": "shards/s43.json",
+   "h": "192f7bb248ee",
+   "ih": "77d349155826",
+   "games": 15,
+   "badges": 346,
+   "bytes": 57921
+  },
+  {
+   "f": "shards/s44.json",
+   "h": "90e5207c9ccb",
+   "ih": "ab560ea6e73a",
+   "games": 12,
+   "badges": 165,
+   "bytes": 27067
+  },
+  {
+   "f": "shards/s45.json",
+   "h": "7b10d13095ff",
+   "ih": "3843f1362fd9",
+   "games": 14,
+   "badges": 299,
+   "bytes": 49684
+  },
+  {
+   "f": "shards/s46.json",
+   "h": "25282709378c",
+   "ih": "6a105ed3b02a",
+   "games": 21,
+   "badges": 254,
+   "bytes": 47834
+  },
+  {
+   "f": "shards/s47.json",
+   "h": "9a9358a6d3eb",
+   "ih": "7661dc1f954b",
+   "games": 7,
+   "badges": 50,
+   "bytes": 8323
+  },
+  {
+   "f": "shards/s48.json",
+   "h": "c48291ef2429",
+   "ih": "474b3b1ba7fc",
+   "games": 12,
+   "badges": 133,
+   "bytes": 21832
+  },
+  {
+   "f": "shards/s49.json",
+   "h": "b9b2d3ce60a2",
+   "ih": "af836157973e",
+   "games": 16,
+   "badges": 317,
+   "bytes": 51995
+  },
+  {
+   "f": "shards/s50.json",
+   "h": "18d29e6942d1",
+   "ih": "529f6d12909e",
+   "games": 22,
+   "badges": 273,
+   "bytes": 45611
+  },
+  {
+   "f": "shards/s51.json",
+   "h": "b9a259d976ec",
+   "ih": "a02f4ba06b41",
+   "games": 11,
+   "badges": 65,
+   "bytes": 13968
+  },
+  {
+   "f": "shards/s52.json",
+   "h": "634437a2210c",
+   "ih": "28752db8e5f1",
+   "games": 18,
+   "badges": 145,
+   "bytes": 24464
+  },
+  {
+   "f": "shards/s53.json",
+   "h": "11b8774ce9d3",
+   "ih": "10fb31720e72",
+   "games": 12,
+   "badges": 109,
+   "bytes": 19062
+  },
+  {
+   "f": "shards/s54.json",
+   "h": "146caa2696f8",
+   "ih": "cf0dcbd3da7a",
+   "games": 17,
+   "badges": 209,
+   "bytes": 40311
+  },
+  {
+   "f": "shards/s55.json",
+   "h": "69e3ce7f846f",
+   "ih": "612ac73031da",
+   "games": 17,
+   "badges": 175,
+   "bytes": 31509
+  },
+  {
+   "f": "shards/s56.json",
+   "h": "3dac55a4166b",
+   "ih": "cbee6ba07108",
+   "games": 12,
+   "badges": 176,
+   "bytes": 30140
+  },
+  {
+   "f": "shards/s57.json",
+   "h": "62af1a272fb5",
+   "ih": "c6c4b73ef27a",
+   "games": 26,
+   "badges": 200,
+   "bytes": 34857
+  },
+  {
+   "f": "shards/s58.json",
+   "h": "9e09dd55a198",
+   "ih": "c2163babcf92",
+   "games": 14,
+   "badges": 338,
+   "bytes": 51023
+  },
+  {
+   "f": "shards/s59.json",
+   "h": "326084f36ea4",
+   "ih": "3409d3ef02fa",
+   "games": 17,
+   "badges": 98,
+   "bytes": 20253
+  },
+  {
+   "f": "shards/s60.json",
+   "h": "69f3e9b58c15",
+   "ih": "129fb711efcb",
+   "games": 11,
+   "badges": 65,
+   "bytes": 12407
+  },
+  {
+   "f": "shards/s61.json",
+   "h": "bf958dc5950a",
+   "ih": "648c958d4a7e",
+   "games": 9,
+   "badges": 151,
+   "bytes": 24541
+  },
+  {
+   "f": "shards/s62.json",
+   "h": "4d67910ca9d2",
+   "ih": "de50fcc353db",
+   "games": 27,
+   "badges": 348,
+   "bytes": 60811
+  },
+  {
+   "f": "shards/s63.json",
+   "h": "82f3f3110c9a",
+   "ih": "43ad7c8af654",
+   "games": 11,
+   "badges": 222,
+   "bytes": 32678
+  }
+ ],
+ "coverage": {
+  "gamesWithPaginationToEnd": 1000,
+  "gamesStale": 0,
+  "badgePagesFetchedThisDb": 1036
+ },
+ "failedGames": [
+  {
+   "u": 1999874107,
+   "rank": 754,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 2355999843,
+   "rank": 397,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 3150475059,
+   "rank": 1008,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10774935925,
+   "rank": 263,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8901905971,
+   "rank": 281,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768905764,
+   "rank": 282,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10772281976,
+   "rank": 305,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10764926550,
+   "rank": 306,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770568427,
+   "rank": 312,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10752743876,
+   "rank": 349,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10715453071,
+   "rank": 357,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10765523466,
+   "rank": 362,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10516066038,
+   "rank": 367,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10774160414,
+   "rank": 371,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10001039611,
+   "rank": 372,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768845402,
+   "rank": 378,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10605467256,
+   "rank": 472,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10043030167,
+   "rank": 475,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770204379,
+   "rank": 478,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10747710159,
+   "rank": 479,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10551595617,
+   "rank": 535,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770605947,
+   "rank": 552,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10440342381,
+   "rank": 558,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10678510075,
+   "rank": 562,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10200967795,
+   "rank": 599,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 9891331827,
+   "rank": 648,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10760891576,
+   "rank": 663,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10119624374,
+   "rank": 694,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10658250410,
+   "rank": 781,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 5944821008,
+   "rank": 807,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10766239678,
+   "rank": 811,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 5615055859,
+   "rank": 852,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 9216313546,
+   "rank": 865,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768349140,
+   "rank": 910,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4917368083,
+   "rank": 944,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10765190004,
+   "rank": 950,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4319996251,
+   "rank": 975,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8613176669,
+   "rank": 1011,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10724269636,
+   "rank": 1018,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770001385,
+   "rank": 1031,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4994161230,
+   "rank": 1064,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 6167925365,
+   "rank": 1092,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10680768992,
+   "rank": 1110,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  }
+ ],
+ "discovery": [
+  {
+   "name": "explore:top-playing-now",
+   "fetched": 98,
+   "added": 98,
+   "pages": 1,
+   "reachedEnd": true,
+   "error": null
+  },
+  {
+   "name": "explore:top-trending",
+   "fetched": 98,
+   "added": 75,
+   "pages": 1,
+   "reachedEnd": true,
+   "error": null
+  },
+  {
+   "name": "explore:most-engaging",
+   "fetched": 0,
+   "added": 0,
+   "pages": 0,
+   "reachedEnd": false,
+   "error": "HTTP 404"
+  },
+  {
+   "name": "explore:top-revisited",
+   "fetched": 87,
+   "added": 70,
+   "pages": 1,
+   "reachedEnd": true,
+   "error": null
+  },
+  {
+   "name": "explore:up-and-coming",
+   "fetched": 98,
+   "added": 37,
+   "pages": 1,
+   "reachedEnd": true,
+   "error": null
+  },
+  {
+   "name": "rolimons:gamelist",
+   "fetched": 1027,
+   "added": 870,
+   "pages": 1,
+   "reachedEnd": false,
+   "error": null,
+   "unresolved": 2
+  }
+ ],
+ "changes": {
+  "gamesAdded": 0,
+  "gamesLeftTop": 0,
+  "gamesReturned": 0,
+  "gamesPurged": 0,
+  "badgesAdded": 0,
+  "badgesAddedInNewGames": 0,
+  "badgesRemoved": 0,
+  "badgesDisabled": 0,
+  "badgesEnabled": 0,
+  "badgesChanged": 0
+ },
+ "comparedAgainstPrevious": false,
+ "http": {
+  "requests": 2140,
+  "retries": 50,
+  "rateLimited": 50,
+  "failures": 3
+ }
+}
