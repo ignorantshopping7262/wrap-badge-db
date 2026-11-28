@@ -1,0 +1,12 @@
+{
+  "name": "wrap-badge-db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate": "node src/generate.mjs",
+    "verify": "node src/verify.mjs out",
+    "test": "node test/run-tests.mjs"
+  }
+}
