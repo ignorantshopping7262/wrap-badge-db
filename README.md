@@ -13,6 +13,7 @@ Builds and auto-updates the badge database used by the **Wrap it up** Roblox gam
 
 Badge row = `[id, name, description, iconImageId, enabled(1/0), created, updated, awardedCount, pastDayAwarded, winRate, firstSeen]` (unix seconds).
 `firstSeen` is the generator run in which the badge was first discovered. The game uses it to find which badges a player has not been checked against yet.
+Game records include compact statistics `pl` (playing), `up` (updated, Unix seconds), `cn` (creator name), `ci` (creator ID), and `v` (visits) when Roblox returns valid values. Zero counts are retained; unavailable values are omitted. Older `vis` visit values are migrated to `v` when loading the previous database.
 
 ## One-time setup (the only manual part)
 

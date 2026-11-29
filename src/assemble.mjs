@@ -13,7 +13,12 @@ export function loadPrev(dir) {
     const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
     for (const s of manifest.shards) {
       const sh = JSON.parse(readFileSync(join(dir, s.f), 'utf8'));
-      for (const g of sh.games) res.games.set(g.u, g);
+      for (const g of sh.games) {
+        // Migrate the former compact visits key while loading older databases.
+        if (g.v === undefined && typeof g.vis === 'number' && Number.isFinite(g.vis) && g.vis >= 0) g.v = g.vis;
+        delete g.vis;
+        res.games.set(g.u, g);
+      }
     }
     res.manifest = manifest;
     res.ok = true;

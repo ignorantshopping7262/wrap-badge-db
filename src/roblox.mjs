@@ -2,6 +2,14 @@ import { HttpError } from './http.mjs';
 
 export const BADGE_FIELDS = ['id', 'name', 'description', 'iconImageId', 'enabled', 'created', 'updated', 'awardedCount', 'pastDayAwarded', 'winRate', 'firstSeen'];
 const iso = (s) => { const t = Date.parse(s); return Number.isFinite(t) ? Math.floor(t / 1000) : 0; };
+const count = (n) => typeof n === 'number' && Number.isFinite(n) && n >= 0 ? n : undefined;
+const creatorId = (n) => typeof n === 'number' && Number.isSafeInteger(n) && n >= 0 ? n : undefined;
+const creatorName = (s) => typeof s === 'string' && s.trim() ? s : undefined;
+const updatedSeconds = (s) => {
+  if (typeof s !== 'string' || !s.trim()) return undefined;
+  const t = Date.parse(s);
+  return Number.isFinite(t) ? Math.floor(t / 1000) : undefined;
+};
 
 // Universe details, 50 per request (API allows up to 100).
 export async function fetchDetails({ http, cfg, ids }) {
@@ -9,13 +17,21 @@ export async function fetchDetails({ http, cfg, ids }) {
   if (!Array.isArray(j.data)) throw new HttpError('games response had no data array');
   const out = {};
   for (const g of j.data) {
-    out[g.id] = {
+    const game = {
       u: g.id, n: g.name, rp: g.rootPlaceId ?? null,
       g: g.genre ?? null, g1: g.genre_l1 ?? null, g2: g.genre_l2 ?? null,
-      cr: iso(g.created), up: iso(g.updated),
-      vis: g.visits ?? 0, fav: g.favoritedCount ?? 0, pl: g.playing ?? 0, mx: g.maxPlayers ?? 0,
-      ci: g.creator?.id ?? null, cn: g.creator?.name ?? null, ct: g.creator?.type ?? null, cv: g.creator?.hasVerifiedBadge ? 1 : 0,
+      cr: iso(g.created),
+      fav: g.favoritedCount ?? 0, mx: g.maxPlayers ?? 0,
+      ct: g.creator?.type ?? null, cv: g.creator?.hasVerifiedBadge ? 1 : 0,
     };
+    const pl = count(g.playing), up = updatedSeconds(g.updated), cn = creatorName(g.creator?.name);
+    const ci = creatorId(g.creator?.id), v = count(g.visits);
+    if (pl !== undefined) game.pl = pl;
+    if (up !== undefined) game.up = up;
+    if (cn !== undefined) game.cn = cn;
+    if (ci !== undefined) game.ci = ci;
+    if (v !== undefined) game.v = v;
+    out[g.id] = game;
   }
   return out;
 }

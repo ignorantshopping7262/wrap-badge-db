@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createMock } from './mock-server.mjs';
 import { run } from '../src/generate.mjs';
+import { loadPrev } from '../src/assemble.mjs';
 import { loadConfig } from '../src/config.mjs';
 import { verify } from '../src/verify.mjs';
 
@@ -33,11 +34,50 @@ await test('1. full crawl: pagination to the end, boundary pages, empty game, co
   assert.equal(byId.get(1006).b.length, 100);           // exactly one full page + empty trailing page
   assert.equal(byId.get(1007).b.length, 0);             // game with no badges
   assert.ok(games.every((g) => g.pe === 1), 'every game paginated to end');
+  const sample = byId.get(1005);
+  assert.equal(sample.pl, mock.world.games.get(1005).playing);
+  assert.equal(sample.up, 1704067200, 'updated is stored in Unix seconds');
+  assert.equal(sample.cn, 'Dev');
+  assert.equal(sample.ci, 7);
+  assert.equal(sample.v, mock.world.games.get(1005).visits);
+  assert.equal(Object.hasOwn(sample, 'vis'), false);
   const expected = [...mock.world.games.values()].filter((g) => g.id < 1060).reduce((n, g) => n + g.badges.length, 0);
   assert.equal(m.totalBadges, expected);
   assert.equal(m.shards.length > 1, true);
   const v = verify(join(d, 'out'), quiet);
   assert.ok(v.ok, JSON.stringify(v.summary.errors));
+  await mock.close();
+});
+
+await test('game statistics keep zero values, omit invalid values, and migrate legacy vis', async () => {
+  const mock = await createMock({ universes: 75 });
+  const zero = mock.world.games.get(1000);
+  Object.assign(zero, { playing: 0, visits: 0, updated: '2024-01-01T00:00:00.999Z' });
+  zero.creator = { id: 0, name: 'Zero' };
+  const invalid = mock.world.games.get(1001);
+  Object.assign(invalid, { playing: -1, visits: null, updated: 'invalid-date' });
+  invalid.creator = { id: 'bad', name: '' };
+  const d = tmp();
+  const cfg = mkCfg(mock);
+  await run(cfg, { out: join(d, 'old'), stateDir: join(d, 's1'), prevDir: null, log: quiet });
+  const oldManifest = readManifest(join(d, 'old'));
+  const oldShard = oldManifest.shards.find((s) => JSON.parse(readFileSync(join(d, 'old', s.f), 'utf8')).games.some((g) => g.u === 1000));
+  const oldPath = join(d, 'old', oldShard.f);
+  const oldData = JSON.parse(readFileSync(oldPath, 'utf8'));
+  const oldGame = oldData.games.find((g) => g.u === 1000);
+  oldGame.vis = oldGame.v;
+  delete oldGame.v;
+  writeFileSync(oldPath, JSON.stringify(oldData));
+  assert.equal(loadPrev(join(d, 'old')).games.get(1000).v, 0, 'legacy zero visits migrate to v');
+  await run(cfg, { out: join(d, 'new'), stateDir: join(d, 's2'), prevDir: join(d, 'old'), log: quiet });
+  const byId = new Map(readShardGames(join(d, 'new')).map((g) => [g.u, g]));
+  assert.equal(byId.get(1000).pl, 0);
+  assert.equal(byId.get(1000).up, 1704067200);
+  assert.equal(byId.get(1000).cn, 'Zero');
+  assert.equal(byId.get(1000).ci, 0);
+  assert.equal(byId.get(1000).v, 0);
+  assert.equal(Object.hasOwn(byId.get(1000), 'vis'), false);
+  for (const key of ['pl', 'up', 'cn', 'ci', 'v']) assert.equal(Object.hasOwn(byId.get(1001), key), false, `${key} omitted when invalid`);
   await mock.close();
 });
 
