@@ -5,7 +5,7 @@ export const SCHEMA = 1;
 // Every value can be overridden with an environment variable (see README).
 export function loadConfig(env = process.env, over = {}) {
   return {
-    target: num(env.TARGET_GAMES, 1000),
+    target: num(env.TARGET_GAMES, 2500),
     shardCount: num(env.SHARD_COUNT, 64),
     baseExplore: env.ROBLOX_EXPLORE_BASE || 'https://apis.roblox.com/explore-api',
     baseGames: env.ROBLOX_GAMES_BASE || 'https://games.roblox.com',
