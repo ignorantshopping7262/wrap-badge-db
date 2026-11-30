@@ -1,0 +1,81 @@
+name: Update badge database
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'     # every 6 hours (UTC)
+  workflow_dispatch: {}          # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+# Never run two crawls at once: they would overwrite each other's progress.
+concurrency:
+  group: badge-db
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350         # GitHub's hard limit is 360; the generator stops itself at 300 min and saves progress
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Unit tests (mock Roblox, no network)
+        run: node test/run-tests.mjs
+
+      - name: Ensure the `data` branch exists
+        run: |
+          git config user.name  "badge-db-bot"
+          git config user.email "badge-db-bot@users.noreply.github.com"
+          if ! git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git checkout --orphan data
+            git rm -rf . >/dev/null 2>&1 || true
+            git commit --allow-empty -m "init data branch"
+            git push origin data
+            git checkout -f "${GITHUB_REF_NAME}"
+          fi
+
+      - name: Check out the published data (previous DB + resume state)
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data-branch
+
+      - name: Generate database
+        id: gen
+        continue-on-error: true
+        run: node src/generate.mjs --out out --state data-branch/state --prev data-branch/current --budget-minutes 300
+
+      - name: Verify generated database
+        id: verify
+        if: ${{ always() && hashFiles('out/manifest.json') != '' }}
+        run: node src/verify.mjs out
+
+      - name: Publish (commit to data branch)
+        if: ${{ always() }}
+        run: |
+          cd data-branch
+          git config user.name  "badge-db-bot"
+          git config user.email "badge-db-bot@users.noreply.github.com"
+          if [ "${{ steps.verify.outcome }}" = "success" ]; then
+            rm -rf current
+            cp -r ../out current
+          fi
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "badge db: $(date -u +%Y-%m-%dT%H:%MZ) (gen=${{ steps.gen.outcome }}, verify=${{ steps.verify.outcome }})"
+            git push origin HEAD:data
+          fi
+
+      - name: Fail the run if generation was not clean
+        if: ${{ steps.gen.outcome == 'failure' || steps.verify.outcome == 'failure' }}
+        run: |
+          echo "Generation was incomplete or had failed games; see the 'Generate database' step log. Progress was saved and the next run resumes."
+          exit 1
