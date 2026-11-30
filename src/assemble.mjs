@@ -59,6 +59,9 @@ export function buildGames({ state, prev, cfg, now }) {
   const purged = [];
   for (const [u, p] of prev.games) {
     if (games.has(u)) continue;
+    // The independent lifetime-visits collection is permanent and must survive
+    // ordinary 2,500-game refreshes without being promoted into the core list.
+    if (p.vs || p.vf) { games.set(u, { ...p, top: 0 }); continue; }
     const left = p.left || now;
     if (now - left > cfg.retainDroppedDays * 86400) { purged.push(u); continue; }
     games.set(u, { ...p, top: 0, left });
@@ -127,6 +130,7 @@ export function writeOutput({ out, games, failedGames, changes, state, cfg, now,
     schema: SCHEMA, runId: state.runId, generatedAt: now, generatedAtIso: new Date(now * 1000).toISOString(),
     dbVersion: sha(shards.map((s) => s.f + s.h).join('|')),
     rankMetric: `discovery order across explore sorts [${cfg.sortIds.join(', ')}] (rank 1 = first); not a guaranteed popularity ordering beyond what those sorts return`,
+    mostVisited: state.mostVisitedReport ?? prev.manifest?.mostVisited ?? null,
     target: cfg.target, topGames, retainedGames: retained, totalGames: games.size, shortfall,
     totalBadges, enabledBadges: enabled, disabledBadges: totalBadges - enabled,
     shardCount: cfg.shardCount, badgeFields: BADGE_FIELDS,
