@@ -1,0 +1,65 @@
+name: Update lifetime-visits badge source
+
+on:
+  schedule:
+    - cron: '47 3 * * *' # separate daily incremental source crawl (UTC)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Share the lock with the main workflow so both read and publish data/current serially.
+concurrency:
+  group: badge-db
+  cancel-in-progress: false
+
+jobs:
+  update-most-visited:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check out the published data branch
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data-branch
+
+      - name: Generate only lifetime-visits additions
+        id: gen
+        continue-on-error: true
+        run: node src/most-visited.mjs --out out --state data-branch/state/most-visited --prev data-branch/current --budget-minutes 300
+
+      - name: Verify generated database
+        id: verify
+        if: ${{ always() && hashFiles('out/manifest.json') != '' }}
+        run: node src/verify.mjs out
+
+      - name: Publish additions to the data branch
+        if: ${{ always() }}
+        run: |
+          cd data-branch
+          git config user.name  "badge-db-bot"
+          git config user.email "badge-db-bot@users.noreply.github.com"
+          if [ "${{ steps.verify.outcome }}" = "success" ]; then
+            rm -rf current
+            cp -r ../out current
+            git add -A
+          fi
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "badge db: lifetime visits source ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push origin HEAD:data
+          fi
+
+      - name: Report incomplete source crawl
+        if: ${{ steps.gen.outcome == 'failure' || steps.verify.outcome == 'failure' }}
+        run: |
+          echo "The source crawl is incomplete or verification failed. Any verified additions and resume state were published; the next scheduled run continues."
+          exit 1
