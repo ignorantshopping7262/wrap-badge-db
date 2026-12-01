@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "runId": "1ca69364",
- "generatedAt": 1796092339,
- "generatedAtIso": "2026-12-01T02:32:19.000Z",
- "dbVersion": "5398050a2364",
+ "runId": "0ee83826",
+ "generatedAt": 1796162376,
+ "generatedAtIso": "2026-12-01T21:59:36.000Z",
+ "dbVersion": "137cf411792a",
  "rankMetric": "discovery order across explore sorts [top-playing-now, top-trending, most-engaging, top-revisited, up-and-coming] (rank 1 = first); not a guaranteed popularity ordering beyond what those sorts return",
  "mostVisited": {
   "source": "Rolimons public gamelist (curated candidate coverage only); Roblox public place-to-universe resolver and games API lifetime visits",
@@ -12,36 +12,36 @@
   "targetSuccessfulRankedGames": 500,
   "successfulRanked": 0,
   "rankedCandidatesWithVisitData": 0,
-  "existingGamesExcluded": 2405,
+  "existingGamesExcluded": 2518,
   "unresolvedPlaces": 7,
-  "addedThisRun": 0,
+  "addedThisRun": 2,
   "mandatoryGames": [
    {
     "placeId": 566399244,
     "name": "Elemental Battlegrounds",
     "universeId": 224422602,
-    "status": "pending",
+    "status": "included",
     "visitRank": null
    },
    {
     "placeId": 823323202,
     "name": "YIN/YANG Ninja Assassin",
     "universeId": 343031442,
-    "status": "pending",
+    "status": "included",
     "visitRank": null
    }
   ],
-  "status": "in-progress",
+  "status": "source-exhausted",
   "failures": 0,
-  "checkedAt": "2026-11-30T12:59:02.110Z"
+  "checkedAt": "2026-12-01T21:59:36.817Z"
  },
  "target": 2500,
  "topGames": 2505,
- "retainedGames": 389,
- "totalGames": 2894,
+ "retainedGames": 391,
+ "totalGames": 2896,
  "shortfall": 0,
- "totalBadges": 39357,
- "enabledBadges": 39357,
+ "totalBadges": 39389,
+ "enabledBadges": 39389,
  "disabledBadges": 0,
  "shardCount": 64,
  "badgeFields": [
@@ -60,7 +60,7 @@
  "shards": [
   {
    "f": "shards/s00.json",
-   "h": "1165bafbd835",
+   "h": "c354bf600705",
    "ih": "883bbcc31e86",
    "games": 55,
    "badges": 348,
@@ -68,7 +68,7 @@
   },
   {
    "f": "shards/s01.json",
-   "h": "eaa0c34eebe7",
+   "h": "14d622e56da5",
    "ih": "4d64acef8e6a",
    "games": 53,
    "badges": 425,
@@ -76,7 +76,7 @@
   },
   {
    "f": "shards/s02.json",
-   "h": "e287d6aead52",
+   "h": "4627d082511c",
    "ih": "7f348fc687f7",
    "games": 44,
    "badges": 767,
@@ -84,7 +84,7 @@
   },
   {
    "f": "shards/s03.json",
-   "h": "24e2045a3d58",
+   "h": "9280dcb2423a",
    "ih": "889a12faa580",
    "games": 50,
    "badges": 958,
@@ -92,7 +92,7 @@
   },
   {
    "f": "shards/s04.json",
-   "h": "e01b7a37571e",
+   "h": "640fd9e121ad",
    "ih": "1f73c6a15839",
    "games": 40,
    "badges": 401,
@@ -100,7 +100,7 @@
   },
   {
    "f": "shards/s05.json",
-   "h": "aaaade8cc036",
+   "h": "4a0ab6574cd3",
    "ih": "d494d9ab3d6d",
    "games": 37,
    "badges": 296,
@@ -108,7 +108,7 @@
   },
   {
    "f": "shards/s06.json",
-   "h": "7f107b4b2441",
+   "h": "c68189060587",
    "ih": "bd302c5848f8",
    "games": 50,
    "badges": 634,
@@ -116,7 +116,7 @@
   },
   {
    "f": "shards/s07.json",
-   "h": "1a65d8b44015",
+   "h": "730c42b7835c",
    "ih": "4d1d73aa2c98",
    "games": 52,
    "badges": 548,
@@ -124,7 +124,7 @@
   },
   {
    "f": "shards/s08.json",
-   "h": "4cec9a978927",
+   "h": "8d6b94256f38",
    "ih": "41e87904b78a",
    "games": 40,
    "badges": 726,
@@ -132,7 +132,7 @@
   },
   {
    "f": "shards/s09.json",
-   "h": "fcf9723a1f54",
+   "h": "abc4542f1179",
    "ih": "b8067d958ec0",
    "games": 44,
    "badges": 1260,
@@ -140,15 +140,15 @@
   },
   {
    "f": "shards/s10.json",
-   "h": "bad2abfa1f01",
-   "ih": "be8eaa7142bc",
-   "games": 45,
-   "badges": 518,
-   "bytes": 92285
+   "h": "e5214bcff3fc",
+   "ih": "f130738ff450",
+   "games": 46,
+   "badges": 531,
+   "bytes": 93967
   },
   {
    "f": "shards/s11.json",
-   "h": "09aa267eafbc",
+   "h": "6a8e7eb13743",
    "ih": "0637c7e1eab8",
    "games": 47,
    "badges": 1017,
@@ -156,7 +156,7 @@
   },
   {
    "f": "shards/s12.json",
-   "h": "106964432a5a",
+   "h": "7234223a794c",
    "ih": "598c47bebcd3",
    "games": 43,
    "badges": 326,
@@ -164,7 +164,7 @@
   },
   {
    "f": "shards/s13.json",
-   "h": "50c8abc7cd61",
+   "h": "454e2e7f1874",
    "ih": "c6de83bb2e15",
    "games": 44,
    "badges": 662,
@@ -172,7 +172,7 @@
   },
   {
    "f": "shards/s14.json",
-   "h": "669855def085",
+   "h": "59577e1260df",
    "ih": "32d6790825b7",
    "games": 40,
    "badges": 544,
@@ -180,7 +180,7 @@
   },
   {
    "f": "shards/s15.json",
-   "h": "c7a12e3e39c5",
+   "h": "73ae6dcfa315",
    "ih": "f294c797939e",
    "games": 48,
    "badges": 585,
@@ -188,7 +188,7 @@
   },
   {
    "f": "shards/s16.json",
-   "h": "4347978647d3",
+   "h": "1834007b3d93",
    "ih": "2305e56082f7",
    "games": 41,
    "badges": 533,
@@ -196,7 +196,7 @@
   },
   {
    "f": "shards/s17.json",
-   "h": "6a6905c1e378",
+   "h": "4508bb0f93f8",
    "ih": "808eac3bab0b",
    "games": 48,
    "badges": 385,
@@ -204,15 +204,15 @@
   },
   {
    "f": "shards/s18.json",
-   "h": "23aad3a30e1f",
-   "ih": "c19b6e65a8a5",
-   "games": 48,
-   "badges": 539,
-   "bytes": 95804
+   "h": "5dab9661b6a2",
+   "ih": "b8e7e9ef5ee1",
+   "games": 49,
+   "badges": 558,
+   "bytes": 98672
   },
   {
    "f": "shards/s19.json",
-   "h": "b05789cc7365",
+   "h": "6239f7705728",
    "ih": "bd7c93ecd268",
    "games": 35,
    "badges": 423,
@@ -220,7 +220,7 @@
   },
   {
    "f": "shards/s20.json",
-   "h": "96b7bf038a32",
+   "h": "7511e99024aa",
    "ih": "16fc749dc0c6",
    "games": 45,
    "badges": 789,
@@ -228,7 +228,7 @@
   },
   {
    "f": "shards/s21.json",
-   "h": "8e1f3286bf97",
+   "h": "50c3c152fc35",
    "ih": "7fc59a2d44c1",
    "games": 42,
    "badges": 570,
@@ -236,7 +236,7 @@
   },
   {
    "f": "shards/s22.json",
-   "h": "9a2aac47b5c3",
+   "h": "48e0f6cd9205",
    "ih": "49e128074bf1",
    "games": 40,
    "badges": 609,
@@ -244,7 +244,7 @@
   },
   {
    "f": "shards/s23.json",
-   "h": "4055132e927c",
+   "h": "20c4148aad14",
    "ih": "530b7668b282",
    "games": 47,
    "badges": 459,
@@ -252,7 +252,7 @@
   },
   {
    "f": "shards/s24.json",
-   "h": "f6311cb1747c",
+   "h": "b9aefccac88e",
    "ih": "b2a6936df1f2",
    "games": 34,
    "badges": 629,
@@ -260,7 +260,7 @@
   },
   {
    "f": "shards/s25.json",
-   "h": "80c104b4a876",
+   "h": "971b44c996b0",
    "ih": "f6732f06caaa",
    "games": 49,
    "badges": 886,
@@ -268,7 +268,7 @@
   },
   {
    "f": "shards/s26.json",
-   "h": "469759d66440",
+   "h": "cd1946be006a",
    "ih": "ab0b16006a5e",
    "games": 47,
    "badges": 424,
@@ -276,7 +276,7 @@
   },
   {
    "f": "shards/s27.json",
-   "h": "4918e4f59811",
+   "h": "b8dd3dc2fa14",
    "ih": "695bfd49298a",
    "games": 44,
    "badges": 680,
@@ -284,7 +284,7 @@
   },
   {
    "f": "shards/s28.json",
-   "h": "6ccad90b07b2",
+   "h": "14f847679cd3",
    "ih": "39942f6af481",
    "games": 50,
    "badges": 733,
@@ -292,7 +292,7 @@
   },
   {
    "f": "shards/s29.json",
-   "h": "4662bab77bc2",
+   "h": "fd41e7313a78",
    "ih": "e150ed723348",
    "games": 36,
    "badges": 1221,
@@ -300,7 +300,7 @@
   },
   {
    "f": "shards/s30.json",
-   "h": "d903d59db5bf",
+   "h": "c1492487f2b0",
    "ih": "25714cebb64c",
    "games": 48,
    "badges": 529,
@@ -308,7 +308,7 @@
   },
   {
    "f": "shards/s31.json",
-   "h": "8739653f9a21",
+   "h": "3e2434058760",
    "ih": "2b0f9c784108",
    "games": 48,
    "badges": 545,
@@ -316,7 +316,7 @@
   },
   {
    "f": "shards/s32.json",
-   "h": "3f9910847d2f",
+   "h": "d63c2bc54415",
    "ih": "ec3950a5a77e",
    "games": 43,
    "badges": 553,
@@ -324,7 +324,7 @@
   },
   {
    "f": "shards/s33.json",
-   "h": "d67d09804afd",
+   "h": "f2057f26bc3b",
    "ih": "2d2b1667ea1b",
    "games": 48,
    "badges": 461,
@@ -332,7 +332,7 @@
   },
   {
    "f": "shards/s34.json",
-   "h": "0e2b28206f36",
+   "h": "2597458d2e8a",
    "ih": "c8d323ed101e",
    "games": 58,
    "badges": 692,
@@ -340,7 +340,7 @@
   },
   {
    "f": "shards/s35.json",
-   "h": "5c54a7b2a9df",
+   "h": "728cd791d650",
    "ih": "ed9911d41326",
    "games": 46,
    "badges": 1570,
@@ -348,7 +348,7 @@
   },
   {
    "f": "shards/s36.json",
-   "h": "89126e9edd5d",
+   "h": "760997e86742",
    "ih": "cec440370633",
    "games": 51,
    "badges": 510,
@@ -356,7 +356,7 @@
   },
   {
    "f": "shards/s37.json",
-   "h": "8463623b04dd",
+   "h": "f7ee4c5ad429",
    "ih": "b1ac42503175",
    "games": 46,
    "badges": 664,
@@ -364,7 +364,7 @@
   },
   {
    "f": "shards/s38.json",
-   "h": "71f56a349f5c",
+   "h": "15657cd1b98d",
    "ih": "2d0adef531b5",
    "games": 44,
    "badges": 383,
@@ -372,7 +372,7 @@
   },
   {
    "f": "shards/s39.json",
-   "h": "f7b543150c34",
+   "h": "d7ca1f0f7c72",
    "ih": "7f53f0866051",
    "games": 41,
    "badges": 816,
@@ -380,7 +380,7 @@
   },
   {
    "f": "shards/s40.json",
-   "h": "c2aa9d4bb1c3",
+   "h": "85f5100509b2",
    "ih": "34d5eabd20c1",
    "games": 52,
    "badges": 1079,
@@ -388,7 +388,7 @@
   },
   {
    "f": "shards/s41.json",
-   "h": "0b32f30ff01b",
+   "h": "8f8c93c677fa",
    "ih": "9aa7787ce47d",
    "games": 51,
    "badges": 386,
@@ -396,7 +396,7 @@
   },
   {
    "f": "shards/s42.json",
-   "h": "b1ba47fe5ef5",
+   "h": "673fd65c5030",
    "ih": "38f5193222b7",
    "games": 38,
    "badges": 529,
@@ -404,7 +404,7 @@
   },
   {
    "f": "shards/s43.json",
-   "h": "d1ede5b1bcf9",
+   "h": "af76f1d4dced",
    "ih": "22a9f535dacf",
    "games": 38,
    "badges": 585,
@@ -412,7 +412,7 @@
   },
   {
    "f": "shards/s44.json",
-   "h": "ae71e7202f66",
+   "h": "25e94f7a841e",
    "ih": "f7839a275314",
    "games": 43,
    "badges": 475,
@@ -420,7 +420,7 @@
   },
   {
    "f": "shards/s45.json",
-   "h": "34f67c547c09",
+   "h": "7f1bf9d1207c",
    "ih": "5b8edc12ef78",
    "games": 35,
    "badges": 481,
@@ -428,7 +428,7 @@
   },
   {
    "f": "shards/s46.json",
-   "h": "bee17fe22de6",
+   "h": "773d9163d36f",
    "ih": "6fa9ece0409e",
    "games": 52,
    "badges": 1488,
@@ -436,7 +436,7 @@
   },
   {
    "f": "shards/s47.json",
-   "h": "7a2b82a1199a",
+   "h": "25ee338dc585",
    "ih": "14a4c22ad4ae",
    "games": 37,
    "badges": 278,
@@ -444,7 +444,7 @@
   },
   {
    "f": "shards/s48.json",
-   "h": "595249d084b2",
+   "h": "e7d5655bc407",
    "ih": "28f52c6c6f3c",
    "games": 39,
    "badges": 573,
@@ -452,7 +452,7 @@
   },
   {
    "f": "shards/s49.json",
-   "h": "8a984c3816a7",
+   "h": "b34dd337a064",
    "ih": "0ec392a349c7",
    "games": 41,
    "badges": 510,
@@ -460,7 +460,7 @@
   },
   {
    "f": "shards/s50.json",
-   "h": "02bb1f3f07a4",
+   "h": "a4732006e9b5",
    "ih": "2e9b2c066c6b",
    "games": 51,
    "badges": 483,
@@ -468,7 +468,7 @@
   },
   {
    "f": "shards/s51.json",
-   "h": "e95a20b2e3ed",
+   "h": "8506fb88b6e7",
    "ih": "fdadaf8abf34",
    "games": 49,
    "badges": 401,
@@ -476,7 +476,7 @@
   },
   {
    "f": "shards/s52.json",
-   "h": "290ba459c14f",
+   "h": "4cbc573cd5bc",
    "ih": "f3bca311bc78",
    "games": 47,
    "badges": 379,
@@ -484,7 +484,7 @@
   },
   {
    "f": "shards/s53.json",
-   "h": "ef92bd6859d8",
+   "h": "b62b6828be7b",
    "ih": "e384200cbcff",
    "games": 48,
    "badges": 393,
@@ -492,7 +492,7 @@
   },
   {
    "f": "shards/s54.json",
-   "h": "69d64809aa17",
+   "h": "e431a346c40d",
    "ih": "d0f3ace376b3",
    "games": 46,
    "badges": 819,
@@ -500,7 +500,7 @@
   },
   {
    "f": "shards/s55.json",
-   "h": "1de82745dbc1",
+   "h": "5c223e07c18c",
    "ih": "00305a2922c0",
    "games": 45,
    "badges": 499,
@@ -508,7 +508,7 @@
   },
   {
    "f": "shards/s56.json",
-   "h": "0d1c3da42333",
+   "h": "8aa01df26227",
    "ih": "245cb128d051",
    "games": 42,
    "badges": 376,
@@ -516,7 +516,7 @@
   },
   {
    "f": "shards/s57.json",
-   "h": "e75626f13fa3",
+   "h": "f0f0e22aeddb",
    "ih": "9817ad92f4e9",
    "games": 65,
    "badges": 659,
@@ -524,7 +524,7 @@
   },
   {
    "f": "shards/s58.json",
-   "h": "91be7f92e314",
+   "h": "ecf0b30c591c",
    "ih": "d9d00c4b5dbb",
    "games": 48,
    "badges": 776,
@@ -532,7 +532,7 @@
   },
   {
    "f": "shards/s59.json",
-   "h": "4a773615ef03",
+   "h": "eedfd3453c1a",
    "ih": "8b7f1e2c22d6",
    "games": 52,
    "badges": 526,
@@ -540,7 +540,7 @@
   },
   {
    "f": "shards/s60.json",
-   "h": "10a6d422ef87",
+   "h": "ac2ecd85d5c0",
    "ih": "0e7efa85ffca",
    "games": 33,
    "badges": 221,
@@ -548,7 +548,7 @@
   },
   {
    "f": "shards/s61.json",
-   "h": "745f47d21778",
+   "h": "c85149f37027",
    "ih": "193d6bbf3a1c",
    "games": 30,
    "badges": 335,
@@ -556,7 +556,7 @@
   },
   {
    "f": "shards/s62.json",
-   "h": "3e811b441d8b",
+   "h": "f471256086aa",
    "ih": "b7c76489d733",
    "games": 56,
    "badges": 1052,
@@ -564,7 +564,7 @@
   },
   {
    "f": "shards/s63.json",
-   "h": "d5ef565a216d",
+   "h": "fe95cd0947ed",
    "ih": "0715db969383",
    "games": 45,
    "badges": 436,
@@ -572,9 +572,9 @@
   }
  ],
  "coverage": {
-  "gamesWithPaginationToEnd": 2894,
+  "gamesWithPaginationToEnd": 2896,
   "gamesStale": 5,
-  "badgePagesFetchedThisDb": 3010
+  "badgePagesFetchedThisDb": 3012
  },
  "failedGames": [
   {
@@ -1678,22 +1678,22 @@
   }
  ],
  "changes": {
-  "gamesAdded": 89,
-  "gamesLeftTop": 264,
-  "gamesReturned": 177,
+  "gamesAdded": 0,
+  "gamesLeftTop": 0,
+  "gamesReturned": 0,
   "gamesPurged": 0,
-  "badgesAdded": 25,
-  "badgesAddedInNewGames": 1438,
-  "badgesRemoved": 2,
+  "badgesAdded": 0,
+  "badgesAddedInNewGames": 0,
+  "badgesRemoved": 0,
   "badgesDisabled": 0,
   "badgesEnabled": 0,
-  "badgesChanged": 1
+  "badgesChanged": 0
  },
  "comparedAgainstPrevious": true,
  "http": {
-  "requests": 5531,
-  "retries": 109,
-  "rateLimited": 109,
-  "failures": 3
+  "requests": 4,
+  "retries": 0,
+  "rateLimited": 0,
+  "failures": 0
  }
 }
