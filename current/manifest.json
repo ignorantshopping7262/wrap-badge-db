@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "runId": "d8e92cac",
- "generatedAt": 1796872749,
- "generatedAtIso": "2026-12-10T03:19:09.000Z",
- "dbVersion": "162c95d66c62",
+ "runId": "84cdbd49",
+ "generatedAt": 1796943810,
+ "generatedAtIso": "2026-12-10T23:03:30.000Z",
+ "dbVersion": "53937f20f55d",
  "rankMetric": "discovery order across explore sorts [top-playing-now, top-trending, most-engaging, top-revisited, up-and-coming] (rank 1 = first); not a guaranteed popularity ordering beyond what those sorts return",
  "mostVisited": {
   "source": "Rolimons public gamelist (curated candidate coverage only); Roblox public place-to-universe resolver and games API lifetime visits",
@@ -37,11 +37,11 @@
  },
  "target": 2500,
  "topGames": 2528,
- "retainedGames": 797,
- "totalGames": 3325,
+ "retainedGames": 824,
+ "totalGames": 3352,
  "shortfall": 0,
- "totalBadges": 43839,
- "enabledBadges": 43839,
+ "totalBadges": 44035,
+ "enabledBadges": 44035,
  "disabledBadges": 0,
  "shardCount": 64,
  "badgeFields": [
@@ -60,526 +60,526 @@
  "shards": [
   {
    "f": "shards/s00.json",
-   "h": "49f67e731ef6",
+   "h": "ea9fde4a57f2",
    "ih": "9a9a0f235fcd",
    "games": 66,
    "badges": 536,
-   "bytes": 99225
+   "bytes": 99261
   },
   {
    "f": "shards/s01.json",
-   "h": "6baf0ffd8061",
+   "h": "a257fde1ca29",
    "ih": "f09eccfc393b",
    "games": 62,
    "badges": 476,
-   "bytes": 89150
+   "bytes": 89155
   },
   {
    "f": "shards/s02.json",
-   "h": "2e64195dd920",
-   "ih": "abf153c009dd",
-   "games": 48,
+   "h": "304ddc48852b",
+   "ih": "3140d3acf81a",
+   "games": 49,
    "badges": 790,
-   "bytes": 128806
+   "bytes": 129267
   },
   {
    "f": "shards/s03.json",
-   "h": "7af84e3eb4f6",
-   "ih": "09a8a4cd50db",
+   "h": "9c229d5d3eaa",
+   "ih": "cd32da64d7a0",
    "games": 56,
-   "badges": 982,
-   "bytes": 154299
+   "badges": 983,
+   "bytes": 154399
   },
   {
    "f": "shards/s04.json",
-   "h": "cd8e9d069cbc",
+   "h": "2789c490e394",
    "ih": "e92b361cb87b",
    "games": 51,
    "badges": 473,
-   "bytes": 85564
+   "bytes": 85512
   },
   {
    "f": "shards/s05.json",
-   "h": "2e16a2b1bedd",
-   "ih": "d4fa83863653",
-   "games": 45,
+   "h": "b26620adbdae",
+   "ih": "0e248fdecb81",
+   "games": 46,
    "badges": 393,
-   "bytes": 74364
+   "bytes": 74630
   },
   {
    "f": "shards/s06.json",
-   "h": "83a09f527eaa",
-   "ih": "6c7a9d92a566",
-   "games": 54,
-   "badges": 671,
-   "bytes": 110739
+   "h": "dbbc441cf466",
+   "ih": "7c938b2f8c80",
+   "games": 55,
+   "badges": 676,
+   "bytes": 111599
   },
   {
    "f": "shards/s07.json",
-   "h": "d842fa9213a8",
+   "h": "d07a496ff9c1",
    "ih": "93e0d6090774",
    "games": 56,
    "badges": 561,
-   "bytes": 93668
+   "bytes": 93650
   },
   {
    "f": "shards/s08.json",
-   "h": "e56bb1fbfd8c",
+   "h": "2f3202809477",
    "ih": "bdf60a799908",
    "games": 45,
    "badges": 757,
-   "bytes": 118817
+   "bytes": 118779
   },
   {
    "f": "shards/s09.json",
-   "h": "3e8fc9bd038c",
+   "h": "d57fde187899",
    "ih": "69caa4aa3403",
    "games": 51,
    "badges": 1331,
-   "bytes": 197162
+   "bytes": 197125
   },
   {
    "f": "shards/s10.json",
-   "h": "f6a85a6a3c1d",
-   "ih": "4995e3f394e5",
+   "h": "fe1d5192c28f",
+   "ih": "dab9eb278455",
    "games": 51,
-   "badges": 565,
-   "bytes": 100218
+   "badges": 567,
+   "bytes": 100564
   },
   {
    "f": "shards/s11.json",
-   "h": "ed5c1d3942ff",
-   "ih": "c53cdb34c823",
-   "games": 56,
-   "badges": 1109,
-   "bytes": 205428
+   "h": "4d6bada28453",
+   "ih": "9f2837de184f",
+   "games": 57,
+   "badges": 1110,
+   "bytes": 205887
   },
   {
    "f": "shards/s12.json",
-   "h": "463f76360c0c",
+   "h": "ed66b1430a07",
    "ih": "2a907dc7b108",
    "games": 48,
    "badges": 393,
-   "bytes": 72568
+   "bytes": 72557
   },
   {
    "f": "shards/s13.json",
-   "h": "40f96bd78a86",
-   "ih": "3bbd5e1f9498",
-   "games": 47,
-   "badges": 671,
-   "bytes": 119974
+   "h": "1c0e3b3cce9a",
+   "ih": "cc243da13951",
+   "games": 49,
+   "badges": 681,
+   "bytes": 122075
   },
   {
    "f": "shards/s14.json",
-   "h": "54cfeb1db035",
+   "h": "690929f3088f",
    "ih": "5676b1b71f43",
    "games": 48,
    "badges": 646,
-   "bytes": 107956
+   "bytes": 108037
   },
   {
    "f": "shards/s15.json",
-   "h": "6a6d34a0eb30",
+   "h": "0178cca4d152",
    "ih": "db90619e58a9",
    "games": 52,
    "badges": 589,
-   "bytes": 106226
+   "bytes": 106265
   },
   {
    "f": "shards/s16.json",
-   "h": "11867473a63a",
-   "ih": "9fd6fc85e780",
-   "games": 50,
-   "badges": 721,
-   "bytes": 118490
+   "h": "fd801f601a27",
+   "ih": "d70b6c349bb9",
+   "games": 52,
+   "badges": 755,
+   "bytes": 123041
   },
   {
    "f": "shards/s17.json",
-   "h": "e40050c14fe8",
-   "ih": "516b19b4538d",
-   "games": 54,
-   "badges": 508,
-   "bytes": 87667
+   "h": "83f946d34485",
+   "ih": "1e82d84f320e",
+   "games": 55,
+   "badges": 517,
+   "bytes": 89216
   },
   {
    "f": "shards/s18.json",
-   "h": "47421bc21098",
+   "h": "830626118f5d",
    "ih": "edeb37c7a3dd",
    "games": 55,
    "badges": 602,
-   "bytes": 106528
+   "bytes": 106502
   },
   {
    "f": "shards/s19.json",
-   "h": "13c98f177c84",
+   "h": "24d5ce1d2041",
    "ih": "a4bfe1b656cd",
    "games": 40,
    "badges": 464,
-   "bytes": 86337
+   "bytes": 86376
   },
   {
    "f": "shards/s20.json",
-   "h": "0c12f6641a54",
+   "h": "d3052a276bf8",
    "ih": "8a3b9969477f",
    "games": 45,
    "badges": 847,
-   "bytes": 129648
+   "bytes": 129643
   },
   {
    "f": "shards/s21.json",
-   "h": "56e7b5bb5342",
-   "ih": "0b7d6aefb420",
+   "h": "783fc64c7e25",
+   "ih": "3fa69ec1fb53",
    "games": 48,
-   "badges": 655,
-   "bytes": 103862
+   "badges": 656,
+   "bytes": 104038
   },
   {
    "f": "shards/s22.json",
-   "h": "f3c2db0ecefd",
+   "h": "9d3104755989",
    "ih": "15b66bab62e5",
    "games": 46,
    "badges": 659,
-   "bytes": 110161
+   "bytes": 110132
   },
   {
    "f": "shards/s23.json",
-   "h": "030430d79c44",
-   "ih": "d0e973bb732d",
-   "games": 55,
-   "badges": 516,
-   "bytes": 90446
+   "h": "772fef580d12",
+   "ih": "a30f4ce04ea6",
+   "games": 57,
+   "badges": 530,
+   "bytes": 93991
   },
   {
    "f": "shards/s24.json",
-   "h": "bac56d36a8d2",
-   "ih": "6f2b17a75713",
-   "games": 40,
-   "badges": 687,
-   "bytes": 115991
+   "h": "e560676923be",
+   "ih": "cd490184d1a2",
+   "games": 41,
+   "badges": 688,
+   "bytes": 116378
   },
   {
    "f": "shards/s25.json",
-   "h": "f05f98e1350b",
+   "h": "2a55ac393eda",
    "ih": "84dd85a72125",
    "games": 62,
    "badges": 1029,
-   "bytes": 158711
+   "bytes": 158912
   },
   {
    "f": "shards/s26.json",
-   "h": "5815874bf84b",
+   "h": "64b93f9e8e24",
    "ih": "fa48ec946bda",
    "games": 56,
    "badges": 589,
-   "bytes": 111118
+   "bytes": 111185
   },
   {
    "f": "shards/s27.json",
-   "h": "2653dd84f6cf",
-   "ih": "f7920deadd36",
+   "h": "f3d39b02b149",
+   "ih": "9305835afeb3",
    "games": 55,
-   "badges": 795,
-   "bytes": 126975
+   "badges": 796,
+   "bytes": 127100
   },
   {
    "f": "shards/s28.json",
-   "h": "db8abeefa984",
-   "ih": "9b82c9f4f3d1",
-   "games": 58,
-   "badges": 882,
-   "bytes": 137389
+   "h": "b9e261c81e8b",
+   "ih": "d02efbf279d6",
+   "games": 60,
+   "badges": 911,
+   "bytes": 142170
   },
   {
    "f": "shards/s29.json",
-   "h": "8485628dd2ab",
+   "h": "5a23a2766897",
    "ih": "6a59b2a6793b",
    "games": 42,
    "badges": 1261,
-   "bytes": 189079
+   "bytes": 189031
   },
   {
    "f": "shards/s30.json",
-   "h": "eee679cb5aae",
+   "h": "90ebb3c4e5d2",
    "ih": "d0ad7918a307",
    "games": 53,
    "badges": 564,
-   "bytes": 90144
+   "bytes": 90131
   },
   {
    "f": "shards/s31.json",
-   "h": "9757018df2e1",
+   "h": "da0835400eb7",
    "ih": "769178514bba",
    "games": 53,
    "badges": 575,
-   "bytes": 110830
+   "bytes": 110833
   },
   {
    "f": "shards/s32.json",
-   "h": "1f001f60a78a",
+   "h": "a32c23f27177",
    "ih": "3b471062d15f",
    "games": 50,
    "badges": 716,
-   "bytes": 122738
+   "bytes": 122874
   },
   {
    "f": "shards/s33.json",
-   "h": "0f9e32eb7913",
-   "ih": "fdcdb1aed20c",
-   "games": 56,
+   "h": "57879d921b2d",
+   "ih": "b094fe465a89",
+   "games": 57,
    "badges": 538,
-   "bytes": 96005
+   "bytes": 96255
   },
   {
    "f": "shards/s34.json",
-   "h": "3a30365fe8d1",
-   "ih": "cb442260c5d0",
+   "h": "bd7e5584c63f",
+   "ih": "4c5875a7d035",
    "games": 67,
-   "badges": 904,
-   "bytes": 152140
+   "badges": 906,
+   "bytes": 152503
   },
   {
    "f": "shards/s35.json",
-   "h": "4ad0131b1f10",
+   "h": "ea8f8d74a142",
    "ih": "032b95590fdc",
    "games": 57,
    "badges": 1702,
-   "bytes": 246447
+   "bytes": 246597
   },
   {
    "f": "shards/s36.json",
-   "h": "c9b638fd9574",
-   "ih": "34dbfd1120c8",
-   "games": 60,
-   "badges": 528,
-   "bytes": 93553
+   "h": "2b0e09cd0add",
+   "ih": "a04acf0a5df9",
+   "games": 61,
+   "badges": 543,
+   "bytes": 95759
   },
   {
    "f": "shards/s37.json",
-   "h": "b9735a7a3abd",
+   "h": "8a0c43c3c4dc",
    "ih": "7fdb69b9643a",
    "games": 48,
    "badges": 683,
-   "bytes": 109139
+   "bytes": 109153
   },
   {
    "f": "shards/s38.json",
-   "h": "af8059a43a8c",
+   "h": "08ab53983c48",
    "ih": "589c3d615960",
    "games": 49,
    "badges": 395,
-   "bytes": 69779
+   "bytes": 69717
   },
   {
    "f": "shards/s39.json",
-   "h": "9bf9b8393287",
+   "h": "968ba0f5fd88",
    "ih": "fc4ae6afcf94",
    "games": 47,
    "badges": 835,
-   "bytes": 195361
+   "bytes": 195364
   },
   {
    "f": "shards/s40.json",
-   "h": "ef70b24f5e7f",
-   "ih": "2bac9ca27c62",
+   "h": "62082a56e796",
+   "ih": "8e73d8072849",
    "games": 60,
-   "badges": 1132,
-   "bytes": 190198
+   "badges": 1133,
+   "bytes": 190353
   },
   {
    "f": "shards/s41.json",
-   "h": "4c7a751363b2",
+   "h": "c11fcd736488",
    "ih": "eec3486dfd2a",
    "games": 63,
    "badges": 465,
-   "bytes": 85580
+   "bytes": 85642
   },
   {
    "f": "shards/s42.json",
-   "h": "a53274f98283",
+   "h": "c0f05d3f10d1",
    "ih": "ac611067558a",
    "games": 43,
    "badges": 553,
-   "bytes": 92381
+   "bytes": 92367
   },
   {
    "f": "shards/s43.json",
-   "h": "655dcff44d00",
-   "ih": "1e325d502c5d",
-   "games": 45,
+   "h": "37c15e701332",
+   "ih": "7f7d9b942a68",
+   "games": 46,
    "badges": 655,
-   "bytes": 112552
+   "bytes": 112911
   },
   {
    "f": "shards/s44.json",
-   "h": "b2fba2ab2121",
+   "h": "e5b8cc1e2a80",
    "ih": "56747f74f9ef",
    "games": 48,
    "badges": 547,
-   "bytes": 93252
+   "bytes": 93302
   },
   {
    "f": "shards/s45.json",
-   "h": "40a3a04c8b0b",
-   "ih": "d506d7b1f1cc",
-   "games": 44,
-   "badges": 626,
-   "bytes": 101781
+   "h": "7d13fabddd49",
+   "ih": "2074e7a04508",
+   "games": 45,
+   "badges": 632,
+   "bytes": 102659
   },
   {
    "f": "shards/s46.json",
-   "h": "85dcf74358f1",
+   "h": "bb1b9e765be9",
    "ih": "fbaa4eda07ce",
    "games": 60,
    "badges": 1528,
-   "bytes": 210327
+   "bytes": 210354
   },
   {
    "f": "shards/s47.json",
-   "h": "9e10b6d56026",
-   "ih": "4550930f79fa",
-   "games": 43,
+   "h": "d020080ff111",
+   "ih": "b5c4bafae1d3",
+   "games": 44,
    "badges": 298,
-   "bytes": 53977
+   "bytes": 54270
   },
   {
    "f": "shards/s48.json",
-   "h": "d849f8c230ee",
+   "h": "e0450335d808",
    "ih": "97664d008019",
    "games": 47,
    "badges": 871,
-   "bytes": 130774
+   "bytes": 130796
   },
   {
    "f": "shards/s49.json",
-   "h": "188ae957f84b",
-   "ih": "6f1de21cb95d",
-   "games": 45,
-   "badges": 544,
-   "bytes": 94449
+   "h": "19331a878899",
+   "ih": "7e806150828d",
+   "games": 47,
+   "badges": 557,
+   "bytes": 96363
   },
   {
    "f": "shards/s50.json",
-   "h": "6ef1f01a661f",
-   "ih": "fbc70b2c3c8a",
+   "h": "33536bab549e",
+   "ih": "d33930171e17",
    "games": 57,
-   "badges": 504,
-   "bytes": 88803
+   "badges": 505,
+   "bytes": 88956
   },
   {
    "f": "shards/s51.json",
-   "h": "1ed72d3fa094",
-   "ih": "c04127fe1b8f",
+   "h": "d7c6bda2c791",
+   "ih": "b29b14a496fd",
    "games": 55,
-   "badges": 440,
-   "bytes": 83310
+   "badges": 441,
+   "bytes": 83445
   },
   {
    "f": "shards/s52.json",
-   "h": "594f9b500c7c",
-   "ih": "e2f6c8374671",
-   "games": 48,
-   "badges": 380,
-   "bytes": 67586
+   "h": "53ec4fe0973c",
+   "ih": "515bdfe0f200",
+   "games": 50,
+   "badges": 384,
+   "bytes": 68578
   },
   {
    "f": "shards/s53.json",
-   "h": "144efa54cbb3",
+   "h": "45f25ea3866e",
    "ih": "366dc5aac289",
    "games": 51,
    "badges": 397,
-   "bytes": 73966
+   "bytes": 74004
   },
   {
    "f": "shards/s54.json",
-   "h": "bd4c7262b895",
-   "ih": "47e7a7f373b6",
-   "games": 53,
+   "h": "ce9f8149fc2c",
+   "ih": "a44ebd8e6976",
+   "games": 54,
    "badges": 858,
-   "bytes": 136715
+   "bytes": 137070
   },
   {
    "f": "shards/s55.json",
-   "h": "dab4df6132ca",
+   "h": "4b8f8a969bba",
    "ih": "ae3c20bd97ac",
    "games": 56,
    "badges": 638,
-   "bytes": 111419
+   "bytes": 111430
   },
   {
    "f": "shards/s56.json",
-   "h": "0be66706e0a0",
-   "ih": "b8cd39981ee8",
+   "h": "dbfb30d98e9c",
+   "ih": "4a834468af83",
    "games": 52,
-   "badges": 415,
-   "bytes": 78612
+   "badges": 418,
+   "bytes": 78956
   },
   {
    "f": "shards/s57.json",
-   "h": "23940d872997",
-   "ih": "f98101338a3e",
+   "h": "2edfe688c278",
+   "ih": "8db556170302",
    "games": 69,
-   "badges": 681,
-   "bytes": 116799
+   "badges": 683,
+   "bytes": 117069
   },
   {
    "f": "shards/s58.json",
-   "h": "dd246fdbb9c8",
-   "ih": "2f8f8b9a14f5",
-   "games": 60,
+   "h": "df79557594cb",
+   "ih": "6cb6857acf6b",
+   "games": 61,
    "badges": 932,
-   "bytes": 144526
+   "bytes": 144822
   },
   {
    "f": "shards/s59.json",
-   "h": "2d529b23e53f",
-   "ih": "b1cb446890ed",
+   "h": "373263fd72f7",
+   "ih": "48a1c2c61be5",
    "games": 53,
-   "badges": 529,
-   "bytes": 94999
+   "badges": 530,
+   "bytes": 95225
   },
   {
    "f": "shards/s60.json",
-   "h": "5daa35d64766",
-   "ih": "494cd4e347d5",
-   "games": 42,
-   "badges": 254,
-   "bytes": 46674
+   "h": "5cf13bf92e68",
+   "ih": "be2f404dc75d",
+   "games": 43,
+   "badges": 255,
+   "bytes": 47100
   },
   {
    "f": "shards/s61.json",
-   "h": "10af15a6cac8",
+   "h": "81767bfc7eb4",
    "ih": "c8c2bdbd57a3",
    "games": 36,
    "badges": 410,
-   "bytes": 75135
+   "bytes": 75090
   },
   {
    "f": "shards/s62.json",
-   "h": "2a23076d821f",
-   "ih": "ddef0596a781",
-   "games": 60,
-   "badges": 1097,
-   "bytes": 183167
+   "h": "d278dcb094f8",
+   "ih": "bb1f5bddcd40",
+   "games": 61,
+   "badges": 1135,
+   "bytes": 188640
   },
   {
    "f": "shards/s63.json",
-   "h": "16ee68abd265",
+   "h": "a3e075871c1f",
    "ih": "d6725652de22",
    "games": 53,
    "badges": 487,
-   "bytes": 82817
+   "bytes": 82831
   }
  ],
  "coverage": {
-  "gamesWithPaginationToEnd": 3325,
+  "gamesWithPaginationToEnd": 3352,
   "gamesStale": 32,
-  "badgePagesFetchedThisDb": 3447
+  "badgePagesFetchedThisDb": 3474
  },
  "failedGames": [
   {
    "u": 218753,
-   "rank": 2064,
+   "rank": 2046,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -587,7 +587,7 @@
   },
   {
    "u": 52547718,
-   "rank": 1402,
+   "rank": 1341,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -595,15 +595,7 @@
   },
   {
    "u": 698978335,
-   "rank": 2031,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 1234355296,
-   "rank": 2866,
+   "rank": 2015,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -611,7 +603,7 @@
   },
   {
    "u": 1637284552,
-   "rank": 1039,
+   "rank": 1001,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -619,7 +611,7 @@
   },
   {
    "u": 1692631458,
-   "rank": 2072,
+   "rank": 2058,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -627,7 +619,7 @@
   },
   {
    "u": 1999874107,
-   "rank": 612,
+   "rank": 572,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -635,7 +627,7 @@
   },
   {
    "u": 2148657137,
-   "rank": 2773,
+   "rank": 2795,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -643,7 +635,7 @@
   },
   {
    "u": 2157233282,
-   "rank": 1344,
+   "rank": 1302,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -651,7 +643,7 @@
   },
   {
    "u": 2227097851,
-   "rank": 2317,
+   "rank": 2324,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -659,7 +651,7 @@
   },
   {
    "u": 2355999843,
-   "rank": 340,
+   "rank": 323,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -667,7 +659,7 @@
   },
   {
    "u": 2402796421,
-   "rank": 1120,
+   "rank": 1087,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -675,7 +667,7 @@
   },
   {
    "u": 2494294834,
-   "rank": 2339,
+   "rank": 2335,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -683,7 +675,7 @@
   },
   {
    "u": 2570733903,
-   "rank": 2457,
+   "rank": 2450,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -691,7 +683,7 @@
   },
   {
    "u": 2575793677,
-   "rank": 2471,
+   "rank": 2464,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -699,7 +691,7 @@
   },
   {
    "u": 2839156349,
-   "rank": 2177,
+   "rank": 2188,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -707,7 +699,7 @@
   },
   {
    "u": 3150475059,
-   "rank": 821,
+   "rank": 755,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -715,7 +707,7 @@
   },
   {
    "u": 3157693601,
-   "rank": 2117,
+   "rank": 2121,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -723,7 +715,7 @@
   },
   {
    "u": 3360454744,
-   "rank": 1609,
+   "rank": 1570,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -731,7 +723,7 @@
   },
   {
    "u": 3386706810,
-   "rank": 2524,
+   "rank": 2536,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -739,7 +731,7 @@
   },
   {
    "u": 3417089901,
-   "rank": 2216,
+   "rank": 2223,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -747,7 +739,7 @@
   },
   {
    "u": 3503896276,
-   "rank": 2256,
+   "rank": 2276,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -755,7 +747,7 @@
   },
   {
    "u": 3533803429,
-   "rank": 2842,
+   "rank": 2875,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -763,7 +755,7 @@
   },
   {
    "u": 3613478757,
-   "rank": 1633,
+   "rank": 1613,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -771,7 +763,7 @@
   },
   {
    "u": 3649378258,
-   "rank": 1412,
+   "rank": 1344,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -779,510 +771,6 @@
   },
   {
    "u": 3715101004,
-   "rank": 1192,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 4261077741,
-   "rank": 488,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10777355901,
-   "rank": 283,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 8901905971,
-   "rank": 284,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10768905764,
-   "rank": 286,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10770703729,
-   "rank": 287,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10772281976,
-   "rank": 288,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10764926550,
-   "rank": 289,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10773881289,
-   "rank": 294,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10775166914,
-   "rank": 300,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10752743876,
-   "rank": 306,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10715453071,
-   "rank": 315,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10765523466,
-   "rank": 319,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10516066038,
-   "rank": 321,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10774160414,
-   "rank": 327,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10001039611,
-   "rank": 329,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10768845402,
-   "rank": 334,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10773926254,
-   "rank": 346,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10605467256,
-   "rank": 379,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10043030167,
-   "rank": 380,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10770204379,
-   "rank": 383,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10747710159,
-   "rank": 385,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10768383600,
-   "rank": 405,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10771290199,
-   "rank": 429,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10551595617,
-   "rank": 434,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10770605947,
-   "rank": 447,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10440342381,
-   "rank": 457,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10678510075,
-   "rank": 458,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10773425091,
-   "rank": 472,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10200967795,
-   "rank": 492,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10768553908,
-   "rank": 511,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10628223804,
-   "rank": 519,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 9891331827,
-   "rank": 527,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10760891576,
-   "rank": 538,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10774244015,
-   "rank": 539,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10119624374,
-   "rank": 566,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10658250410,
-   "rank": 635,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 5944821008,
-   "rank": 646,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 8925924444,
-   "rank": 648,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 10766239678,
-   "rank": 651,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10778452008,
-   "rank": 667,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 5615055859,
-   "rank": 675,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 9216313546,
-   "rank": 684,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10768349140,
-   "rank": 717,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 4917368083,
-   "rank": 751,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10765190004,
-   "rank": 756,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 4319996251,
-   "rank": 787,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10289201563,
-   "rank": 808,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 8613176669,
-   "rank": 823,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10724269636,
-   "rank": 829,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10770001385,
-   "rank": 837,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 4994161230,
-   "rank": 871,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 9877481048,
-   "rank": 873,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": true
-  },
-  {
-   "u": 6167925365,
-   "rank": 894,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10680768992,
-   "rank": 914,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 6229706789,
-   "rank": 947,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 5885971085,
-   "rank": 1004,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10618667063,
-   "rank": 1082,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 8335547971,
-   "rank": 1133,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10775175971,
-   "rank": 1137,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10764300350,
-   "rank": 1143,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 10480747190,
-   "rank": 1149,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 9067401541,
-   "rank": 1154,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 8041232013,
    "rank": 1169,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
@@ -1290,8 +778,512 @@
    "carriedForward": false
   },
   {
+   "u": 4261077741,
+   "rank": 448,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10777355901,
+   "rank": 272,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 8901905971,
+   "rank": 274,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768905764,
+   "rank": 275,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770703729,
+   "rank": 276,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10772281976,
+   "rank": 278,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10764926550,
+   "rank": 279,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10773881289,
+   "rank": 281,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10775166914,
+   "rank": 289,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10752743876,
+   "rank": 294,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10715453071,
+   "rank": 300,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10765523466,
+   "rank": 302,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10516066038,
+   "rank": 305,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10774160414,
+   "rank": 310,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10001039611,
+   "rank": 311,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768845402,
+   "rank": 314,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10773926254,
+   "rank": 328,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10605467256,
+   "rank": 365,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10043030167,
+   "rank": 366,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770204379,
+   "rank": 367,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10747710159,
+   "rank": 369,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768383600,
+   "rank": 380,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10771290199,
+   "rank": 401,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10551595617,
+   "rank": 403,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770605947,
+   "rank": 420,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10440342381,
+   "rank": 424,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10678510075,
+   "rank": 426,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10773425091,
+   "rank": 437,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10200967795,
+   "rank": 453,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768553908,
+   "rank": 476,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10628223804,
+   "rank": 484,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 9891331827,
+   "rank": 498,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10760891576,
+   "rank": 508,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10774244015,
+   "rank": 510,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10119624374,
+   "rank": 532,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10658250410,
+   "rank": 586,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 5944821008,
+   "rank": 602,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8925924444,
+   "rank": 604,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 10766239678,
+   "rank": 608,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10778452008,
+   "rank": 621,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 5615055859,
+   "rank": 633,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 9216313546,
+   "rank": 644,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10768349140,
+   "rank": 681,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4917368083,
+   "rank": 704,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10765190004,
+   "rank": 708,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4319996251,
+   "rank": 726,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10289201563,
+   "rank": 746,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8613176669,
+   "rank": 756,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10724269636,
+   "rank": 767,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10770001385,
+   "rank": 776,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 4994161230,
+   "rank": 817,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 9877481048,
+   "rank": 820,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": true
+  },
+  {
+   "u": 6167925365,
+   "rank": 849,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10680768992,
+   "rank": 856,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 6229706789,
+   "rank": 907,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 5885971085,
+   "rank": 972,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10618667063,
+   "rank": 1041,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8335547971,
+   "rank": 1101,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10775175971,
+   "rank": 1103,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10764300350,
+   "rank": 1109,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 10480747190,
+   "rank": 1114,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 9067401541,
+   "rank": 1120,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
+   "u": 8041232013,
+   "rank": 1136,
+   "stage": "details",
+   "error": "universe not returned by games API (hidden/terminated?)",
+   "status": null,
+   "carriedForward": false
+  },
+  {
    "u": 9526307912,
-   "rank": 1178,
+   "rank": 1150,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1299,7 +1291,7 @@
   },
   {
    "u": 10406956174,
-   "rank": 1216,
+   "rank": 1193,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1307,7 +1299,7 @@
   },
   {
    "u": 10335105369,
-   "rank": 1224,
+   "rank": 1200,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1315,7 +1307,7 @@
   },
   {
    "u": 10773380485,
-   "rank": 1232,
+   "rank": 1205,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1323,7 +1315,7 @@
   },
   {
    "u": 10377327838,
-   "rank": 1234,
+   "rank": 1206,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1331,7 +1323,7 @@
   },
   {
    "u": 7141367886,
-   "rank": 1260,
+   "rank": 1225,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1339,7 +1331,7 @@
   },
   {
    "u": 10774140929,
-   "rank": 1263,
+   "rank": 1230,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1347,7 +1339,7 @@
   },
   {
    "u": 6691764291,
-   "rank": 1314,
+   "rank": 1283,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1355,7 +1347,7 @@
   },
   {
    "u": 4991126644,
-   "rank": 1345,
+   "rank": 1304,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1363,7 +1355,7 @@
   },
   {
    "u": 6696082534,
-   "rank": 1356,
+   "rank": 1308,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1371,7 +1363,7 @@
   },
   {
    "u": 9911988958,
-   "rank": 1357,
+   "rank": 1309,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1379,7 +1371,7 @@
   },
   {
    "u": 10770575733,
-   "rank": 1378,
+   "rank": 1319,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1387,7 +1379,7 @@
   },
   {
    "u": 10545879268,
-   "rank": 1432,
+   "rank": 1355,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1395,7 +1387,7 @@
   },
   {
    "u": 5582285009,
-   "rank": 1463,
+   "rank": 1403,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1403,7 +1395,7 @@
   },
   {
    "u": 10041928466,
-   "rank": 1492,
+   "rank": 1443,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1411,7 +1403,7 @@
   },
   {
    "u": 6824865908,
-   "rank": 1524,
+   "rank": 1480,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1419,7 +1411,7 @@
   },
   {
    "u": 10455462279,
-   "rank": 1543,
+   "rank": 1508,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1427,7 +1419,7 @@
   },
   {
    "u": 4652129092,
-   "rank": 1554,
+   "rank": 1523,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1435,7 +1427,7 @@
   },
   {
    "u": 10773370522,
-   "rank": 1567,
+   "rank": 1537,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1443,7 +1435,7 @@
   },
   {
    "u": 4933348430,
-   "rank": 1583,
+   "rank": 1549,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1451,7 +1443,7 @@
   },
   {
    "u": 10356701370,
-   "rank": 1606,
+   "rank": 1567,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1459,7 +1451,7 @@
   },
   {
    "u": 10737626980,
-   "rank": 1657,
+   "rank": 1640,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1467,7 +1459,7 @@
   },
   {
    "u": 6236162143,
-   "rank": 1672,
+   "rank": 1658,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1475,7 +1467,7 @@
   },
   {
    "u": 10714746778,
-   "rank": 1690,
+   "rank": 1678,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1483,7 +1475,7 @@
   },
   {
    "u": 6417098982,
-   "rank": 1702,
+   "rank": 1691,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1491,7 +1483,7 @@
   },
   {
    "u": 5137182603,
-   "rank": 1781,
+   "rank": 1764,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1499,7 +1491,7 @@
   },
   {
    "u": 7547226895,
-   "rank": 1794,
+   "rank": 1776,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1507,7 +1499,7 @@
   },
   {
    "u": 10514488908,
-   "rank": 1874,
+   "rank": 1858,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1515,7 +1507,7 @@
   },
   {
    "u": 4703805278,
-   "rank": 1922,
+   "rank": 1891,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1523,7 +1515,7 @@
   },
   {
    "u": 6851777385,
-   "rank": 1964,
+   "rank": 1938,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1531,7 +1523,7 @@
   },
   {
    "u": 10759661128,
-   "rank": 1966,
+   "rank": 1941,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1539,7 +1531,7 @@
   },
   {
    "u": 5344729474,
-   "rank": 1990,
+   "rank": 1960,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1547,7 +1539,7 @@
   },
   {
    "u": 9599808796,
-   "rank": 2015,
+   "rank": 2000,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1555,7 +1547,7 @@
   },
   {
    "u": 6029235117,
-   "rank": 2033,
+   "rank": 2017,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1563,7 +1555,7 @@
   },
   {
    "u": 10589700691,
-   "rank": 2095,
+   "rank": 2096,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1571,7 +1563,7 @@
   },
   {
    "u": 5655148138,
-   "rank": 2193,
+   "rank": 2210,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1579,7 +1571,7 @@
   },
   {
    "u": 6959846663,
-   "rank": 2373,
+   "rank": 2374,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1595,7 +1587,7 @@
   },
   {
    "u": 10008662615,
-   "rank": 2401,
+   "rank": 2400,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1603,7 +1595,7 @@
   },
   {
    "u": 6737531547,
-   "rank": 2435,
+   "rank": 2434,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1611,7 +1603,7 @@
   },
   {
    "u": 10181955572,
-   "rank": 2438,
+   "rank": 2436,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1619,7 +1611,7 @@
   },
   {
    "u": 10278774552,
-   "rank": 2480,
+   "rank": 2471,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1627,7 +1619,7 @@
   },
   {
    "u": 6193271286,
-   "rank": 2528,
+   "rank": 2537,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1635,7 +1627,7 @@
   },
   {
    "u": 6548976575,
-   "rank": 2584,
+   "rank": 2598,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1643,7 +1635,7 @@
   },
   {
    "u": 10769443420,
-   "rank": 2606,
+   "rank": 2617,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1651,7 +1643,7 @@
   },
   {
    "u": 8728034884,
-   "rank": 2624,
+   "rank": 2633,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1659,7 +1651,7 @@
   },
   {
    "u": 7107295166,
-   "rank": 2647,
+   "rank": 2670,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1667,7 +1659,7 @@
   },
   {
    "u": 6256650652,
-   "rank": 2702,
+   "rank": 2722,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1675,7 +1667,7 @@
   },
   {
    "u": 10494847029,
-   "rank": 2717,
+   "rank": 2739,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1683,7 +1675,7 @@
   },
   {
    "u": 5005592935,
-   "rank": 2742,
+   "rank": 2756,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1691,7 +1683,7 @@
   },
   {
    "u": 5479965069,
-   "rank": 2764,
+   "rank": 2786,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1699,7 +1691,7 @@
   },
   {
    "u": 7537130234,
-   "rank": 2813,
+   "rank": 2835,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1707,7 +1699,7 @@
   },
   {
    "u": 5117605201,
-   "rank": 2832,
+   "rank": 2860,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1715,23 +1707,7 @@
   },
   {
    "u": 8907796617,
-   "rank": 2835,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 9025363969,
-   "rank": 2850,
-   "stage": "details",
-   "error": "universe not returned by games API (hidden/terminated?)",
-   "status": null,
-   "carriedForward": false
-  },
-  {
-   "u": 6102498199,
-   "rank": 2854,
+   "rank": 2869,
    "stage": "details",
    "error": "universe not returned by games API (hidden/terminated?)",
    "status": null,
@@ -1741,16 +1717,16 @@
  "discovery": [
   {
    "name": "explore:top-playing-now",
-   "fetched": 97,
-   "added": 97,
+   "fetched": 96,
+   "added": 96,
    "pages": 1,
    "reachedEnd": true,
    "error": null
   },
   {
    "name": "explore:top-trending",
-   "fetched": 98,
-   "added": 75,
+   "fetched": 97,
+   "added": 71,
    "pages": 1,
    "reachedEnd": true,
    "error": null
@@ -1765,24 +1741,24 @@
   },
   {
    "name": "explore:top-revisited",
-   "fetched": 88,
-   "added": 70,
+   "fetched": 87,
+   "added": 68,
    "pages": 1,
    "reachedEnd": true,
    "error": null
   },
   {
    "name": "explore:up-and-coming",
-   "fetched": 98,
-   "added": 40,
+   "fetched": 97,
+   "added": 36,
    "pages": 1,
    "reachedEnd": true,
    "error": null
   },
   {
    "name": "rolimons:gamelist",
-   "fetched": 2761,
-   "added": 2593,
+   "fetched": 2783,
+   "added": 2604,
    "pages": 1,
    "reachedEnd": false,
    "error": null,
@@ -1790,20 +1766,20 @@
   }
  ],
  "changes": {
-  "gamesAdded": 16,
-  "gamesLeftTop": 250,
-  "gamesReturned": 184,
+  "gamesAdded": 27,
+  "gamesLeftTop": 149,
+  "gamesReturned": 122,
   "gamesPurged": 0,
-  "badgesAdded": 50,
-  "badgesAddedInNewGames": 176,
-  "badgesRemoved": 6,
+  "badgesAdded": 28,
+  "badgesAddedInNewGames": 169,
+  "badgesRemoved": 1,
   "badgesDisabled": 0,
   "badgesEnabled": 0,
-  "badgesChanged": 16
+  "badgesChanged": 48
  },
  "comparedAgainstPrevious": true,
  "http": {
-  "requests": 5542,
+  "requests": 5564,
   "retries": 109,
   "rateLimited": 109,
   "failures": 2
